@@ -65,6 +65,7 @@ E:\My_Permnemt_Portfolio\
     │   └── vyankateshwar_profile.jpg                               # Profile photo
     ├── certificates/                                               # High-res verified certificates
     │   ├── auspify-technologies-full-stack-internship.jpg
+    │   ├── ccit-full-stack-python-internship-letter.jpg
     │   ├── smart-india-hackathon-2026.jpg
     │   ├── python-certificate-ccit.jpg
     │   ├── javascript-certificate-ccit.jpg
