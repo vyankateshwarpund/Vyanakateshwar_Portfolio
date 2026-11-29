@@ -32,7 +32,7 @@ E:\My_Permnemt_Portfolio\
 ├── skills.html                                                     # Technical Skills & Recruiter Metrics
 ├── projects.html                                                   # Complete Projects Showcase with Live Filter & Search
 ├── services.html                                                   # Engineering Services Showcase
-├── certificates.html                                               # Certifications & Credentials (SIH 2026, Python, MySQL, Git, HTML/CSS)
+├── certificates.html                                               # Certifications & Credentials (SIH 2026, Auspify, Python, JS, Bootstrap, MongoDB, MySQL, Git, HTML/CSS)
 ├── gallery.html                                                    # Visual Portfolio Gallery with Modal Lightboxes
 ├── resume.html                                                     # Verified ATS PDF Resume Viewer & Direct Download
 ├── contact.html                                                    # Contact & Message Form with Validation
@@ -64,8 +64,12 @@ E:\My_Permnemt_Portfolio\
     ├── profile/
     │   └── vyankateshwar_profile.jpg                               # Profile photo
     ├── certificates/                                               # High-res verified certificates
+    │   ├── auspify-technologies-full-stack-internship.jpg
     │   ├── smart-india-hackathon-2026.jpg
     │   ├── python-certificate-ccit.jpg
+    │   ├── javascript-certificate-ccit.jpg
+    │   ├── bootstrap-certificate-ccit.jpg
+    │   ├── mongodb-certificate-ccit.jpg
     │   ├── mysql-certificate-ccit.jpg
     │   ├── github-certificate-ccit.jpg
     │   └── html-css-certificate-ccit.jpg
